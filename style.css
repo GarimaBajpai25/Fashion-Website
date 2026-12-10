@@ -81,10 +81,8 @@ select {
     color: #d14d72;
 }
 
-.nav-icons {
-    display: flex;
-    gap: 10px;
-}
+
+
 
 .icon-btn {
     background: #fff1f5;
