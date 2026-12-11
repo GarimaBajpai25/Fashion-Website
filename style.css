@@ -113,6 +113,25 @@ select {
 =============================================================*/
 
 
+.hero {
+    min-height: 620px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 80px 10%;
+
+    background:
+        linear-gradient(
+            120deg,
+            #fff5f8,
+            #f9eef7
+        );
+}
+
+
+
 .hero-content {
     width: 50%;
 }
