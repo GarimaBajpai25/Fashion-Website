@@ -175,6 +175,21 @@ select {
 }
 
 
+.hero-btn {
+    display: inline-block;
+
+    background: #d14d72;
+
+    color: white;
+
+    padding: 14px 27px;
+
+    border-radius: 30px;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+}
 
 
 
