@@ -326,6 +326,17 @@ select {
 
 
 
+.section-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    margin-bottom: 35px;
+}
+
+
 
 
 .filters {
