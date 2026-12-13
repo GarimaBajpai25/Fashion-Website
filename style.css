@@ -360,11 +360,6 @@ select {
     outline: none;
 }
 
-.filters input:focus,
-.filters select:focus {
-    border-color: #d14d72;
-}
-
 
 
 /* =======================================================================================
