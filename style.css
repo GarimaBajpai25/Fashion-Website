@@ -382,6 +382,19 @@ select {
 }
 
 
+.product-card {
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    border: 1px solid #eee;
+
+    transition: 0.3s;
+
+    position: relative;
+}
 
 
 
