@@ -360,6 +360,11 @@ select {
     outline: none;
 }
 
+.filters input:focus,
+.filters select:focus {
+    border-color: #d14d72;
+}
+
 
 
 /* =======================================================================================
@@ -376,19 +381,9 @@ select {
     gap: 25px;
 }
 
-.product-card {
-    background: white;
 
-    border-radius: 15px;
 
-    overflow: hidden;
 
-    border: 1px solid #eee;
-
-    transition: 0.3s;
-
-    position: relative;
-}
 
 .product-card:hover {
     transform: translateY(-7px);
