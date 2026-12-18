@@ -489,13 +489,8 @@ select {
 
 
 
-.product-bottom {
-    display: flex;
 
-    align-items: center;
 
-    justify-content: space-between;
-}
 
 .price {
     font-size: 18px;
