@@ -489,14 +489,20 @@ select {
 
 
 
+.product-bottom {
+    display: flex;
 
+    align-items: center;
 
-
-.price {
-    font-size: 18px;
-
-    font-weight: 600;
+    justify-content: space-between;
 }
+
+
+
+
+
+
+
 
 .add-cart {
     border: none;
