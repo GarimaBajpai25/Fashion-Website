@@ -508,6 +508,23 @@ select {
 
 
 
+.add-cart {
+    border: none;
+
+    background: #252025;
+
+    color: white;
+
+    padding: 8px 13px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
 
 
 .add-cart:hover {
